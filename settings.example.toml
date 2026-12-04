@@ -1,0 +1,21 @@
+# Copy this file to settings.toml and fill in your school's values.
+# Git ignores settings.toml, so these values are never committed to the repository.
+
+# Your contact email. BLS refuses some downloads without one. It is sent only to
+# BLS, in the User-Agent header of each BLS download request.
+contact_email = "your.email@your-school.edu"
+
+# Your school's IPEDS UnitID. Look your school up in College Navigator
+# (https://nces.ed.gov/collegenavigator/); the number is listed as "IPEDS ID".
+unitid = 0
+
+# Two-letter postal code of the state whose projections you want, for example "OH".
+state = ""
+
+# Optional. Five-digit OEWS metro area code, for local wages. Leave "" to skip.
+# If the code is wrong, the run stops and lists the metro codes in your state.
+metro_code = ""
+
+# Optional. A CSV with the columns program_name,cip that maps your programs to CIP
+# codes (see programs.example.csv). Leave "" to report by CIP code only.
+programs_file = ""

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Your settings (holds your contact email); copy settings.example.toml to create it
+settings.toml
+
+# Downloaded source files and generated output; re-created by each run
+raw/
+output/
+logs/
+
+# OS cruft
+.DS_Store
+Thumbs.db
